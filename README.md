@@ -14,3 +14,5 @@
 4.as an administrator, i want to add new events so that students can participate.
 5.as an administrator i want to update event details so that students get correct informaion.
 6. as a faculty members i want to monitor student participation,so that i can track their performance
+7. as a coordinator i want to schedule events so that events run smoothly.
+8.as a Committee members i want to manage activities so that events are organized.
